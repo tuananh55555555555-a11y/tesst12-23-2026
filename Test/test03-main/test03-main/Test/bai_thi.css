@@ -171,3 +171,65 @@ h1.brand {
   height: 8vh;
   background-color: #16a085;
 }
+
+/* CÂU 7 */
+.the {
+  box-sizing: content-box;
+  width: 200px;
+  padding: 15px;
+  border: 1px solid #bdc3c7;
+  margin: 10px auto;
+}
+
+/* CÂU 8 */
+.the h4 {
+  margin-top: 0;
+  margin-bottom: 4px;
+}
+
+.mota {
+  margin: 0;
+  padding: 0;
+}
+
+/* CÂU 9 */
+.khung {
+  position: relative;
+  height: 80px;
+  border: 1px dashed #7f8c8d;
+}
+
+.nhan {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  background-color: #f39c12;
+  color: #fff;
+  padding: 2px 8px;
+}
+
+.lech {
+  position: relative;
+  top: -10px;
+  left: -15px;
+}
+
+/* CÂU 10 */
+.menu-main {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #2c3e50;
+  padding: 10px 20px;
+}
+
+.thong-bao-noi {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 200;
+  background-color: #27ae60;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 4px;
+}
